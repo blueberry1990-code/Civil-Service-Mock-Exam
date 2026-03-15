@@ -1,0 +1,7 @@
+{
+  "name": "Copy of CSME: The Civil Service Mock Exam AI by CGPalabs",
+  "description": "An AI-powered Socratic tutor for Civil Service exam preparation, featuring mock tests and performance analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
